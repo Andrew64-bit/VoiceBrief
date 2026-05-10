@@ -12,6 +12,22 @@ swift build
 swift test
 ```
 
+Prototipo registrazione (FR-001):
+
+Questo repository include un prototipo macOS minimale che sfrutta una status bar app e registra audio locale.
+
+Per eseguire il prototipo (macOS):
+
+```bash
+# compila ed esegui l'app di prova (richiede GUI per NSApplication loop)
+swift run -c debug VoiceBriefInsertionSpike
+```
+
+La hotkey registrata è `Cmd+Shift+Space` e alterna start/stop della registrazione. Il file di output viene scritto in `/tmp/voicebrief_recording.caf`.
+
+Nota: al primo avvio verrà richiesta l'autorizzazione al Microfono; concedila in System Settings -> Privacy & Security -> Microphone.
+
+
 Comandi utili:
 - Creare branch: `git checkout -b feature/brief-taskintent`
 - Eseguire l'app (spike): aprire Xcode o usare `swift run` se il package fornisce un eseguibile.
