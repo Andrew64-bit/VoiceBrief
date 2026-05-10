@@ -30,6 +30,20 @@ Nota: al primo avvio verrà richiesta l'autorizzazione al Microfono; concedila i
 Fallback e comportamento quando il microfono è negato
 - Se il permesso Microphone è negato, l'app usa un fallback "copy-only": invece di registrare, copia un transcript placeholder nella clipboard. Questo permette di testare il flusso senza permessi audio e preservare la sicurezza.
 
+Installare un ASR locale (opzionale)
+-- Per usare il trascrittore locale basato su `whisper` (openai/whisper) installa:
+
+```bash
+# raccomandato: set up virtualenv
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -U openai-whisper
+brew install ffmpeg
+```
+
+Il Transcriber cercherà la CLI `whisper` in PATH e la userà se disponibile. Se non trovata, userà il comportamento di fallback simulato.
+
+
 
 
 Comandi utili:
