@@ -27,6 +27,10 @@ La hotkey registrata è `Cmd+Shift+Space` e alterna start/stop della registrazio
 
 Nota: al primo avvio verrà richiesta l'autorizzazione al Microfono; concedila in System Settings -> Privacy & Security -> Microphone.
 
+Fallback e comportamento quando il microfono è negato
+- Se il permesso Microphone è negato, l'app usa un fallback "copy-only": invece di registrare, copia un transcript placeholder nella clipboard. Questo permette di testare il flusso senza permessi audio e preservare la sicurezza.
+
+
 
 Comandi utili:
 - Creare branch: `git checkout -b feature/brief-taskintent`
